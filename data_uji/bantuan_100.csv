@@ -1,0 +1,101 @@
+id_bantuan,jenis,jumlah,satuan
+B00058,Minyak Goreng,1570,liter
+B00070,Minyak Goreng,2253,liter
+B00016,Mie Instan,257,dus
+B00074,Minyak Goreng,2178,liter
+B00096,Selimut,1802,lembar
+B00072,Obat-obatan,1941,paket
+B00015,Air Mineral,793,dus
+B00090,Tenda,4115,unit
+B00062,Pakaian Layak,1192,paket
+B00043,Tenda,3686,unit
+B00041,Selimut,2113,lembar
+B00100,Pakaian Layak,2267,paket
+B00087,Obat-obatan,2030,paket
+B00020,Pakaian Layak,4319,paket
+B00053,Beras,1667,kg
+B00098,Minyak Goreng,1186,liter
+B00035,Tenda,1455,unit
+B00028,Selimut,3270,lembar
+B00026,Tenda,1731,unit
+B00001,Tenda,2983,unit
+B00063,Mie Instan,3239,dus
+B00003,Tenda,2447,unit
+B00022,Tenda,1625,unit
+B00067,Air Mineral,890,dus
+B00061,Mie Instan,2116,dus
+B00019,Pakaian Layak,757,paket
+B00083,Beras,3869,kg
+B00091,Beras,1190,kg
+B00097,Beras,3346,kg
+B00047,Mie Instan,2591,dus
+B00057,Tenda,4402,unit
+B00032,Pakaian Layak,1071,paket
+B00080,Air Mineral,4529,dus
+B00071,Pakaian Layak,2109,paket
+B00088,Air Mineral,1674,dus
+B00086,Pakaian Layak,4397,paket
+B00095,Obat-obatan,1643,paket
+B00005,Selimut,749,lembar
+B00038,Selimut,2771,lembar
+B00046,Pakaian Layak,3165,paket
+B00012,Selimut,434,lembar
+B00006,Selimut,156,lembar
+B00085,Minyak Goreng,4172,liter
+B00025,Obat-obatan,1682,paket
+B00027,Selimut,2386,lembar
+B00018,Air Mineral,1765,dus
+B00007,Minyak Goreng,1617,liter
+B00034,Mie Instan,644,dus
+B00017,Obat-obatan,1627,paket
+B00031,Air Mineral,1561,dus
+B00075,Minyak Goreng,4702,liter
+B00004,Selimut,4311,lembar
+B00056,Selimut,4117,lembar
+B00013,Air Mineral,3228,dus
+B00076,Mie Instan,4167,dus
+B00050,Beras,3769,kg
+B00008,Selimut,1446,lembar
+B00054,Minyak Goreng,4004,liter
+B00040,Mie Instan,814,dus
+B00066,Mie Instan,4675,dus
+B00069,Tenda,4291,unit
+B00064,Air Mineral,1890,dus
+B00068,Mie Instan,4696,dus
+B00048,Minyak Goreng,190,liter
+B00099,Selimut,3217,lembar
+B00073,Tenda,3715,unit
+B00049,Beras,1636,kg
+B00059,Pakaian Layak,1368,paket
+B00051,Mie Instan,2214,dus
+B00029,Air Mineral,2139,dus
+B00089,Beras,3577,kg
+B00093,Selimut,2246,lembar
+B00021,Tenda,3413,unit
+B00030,Minyak Goreng,2463,liter
+B00065,Selimut,1387,lembar
+B00055,Selimut,207,lembar
+B00078,Beras,350,kg
+B00033,Selimut,4649,lembar
+B00009,Air Mineral,4379,dus
+B00039,Selimut,2128,lembar
+B00044,Minyak Goreng,1534,liter
+B00082,Minyak Goreng,3047,liter
+B00010,Mie Instan,2679,dus
+B00079,Selimut,2483,lembar
+B00037,Minyak Goreng,3060,liter
+B00036,Beras,616,kg
+B00023,Obat-obatan,2132,paket
+B00077,Minyak Goreng,3810,liter
+B00045,Minyak Goreng,321,liter
+B00092,Obat-obatan,1404,paket
+B00094,Pakaian Layak,4155,paket
+B00024,Mie Instan,4955,dus
+B00081,Minyak Goreng,3427,liter
+B00052,Obat-obatan,4034,paket
+B00042,Minyak Goreng,2300,liter
+B00084,Obat-obatan,2815,paket
+B00002,Air Mineral,765,dus
+B00011,Beras,744,kg
+B00060,Air Mineral,3662,dus
+B00014,Minyak Goreng,738,liter

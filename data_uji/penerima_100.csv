@@ -1,0 +1,101 @@
+id_penerima,nama,jumlah_keluarga,lokasi
+P00039,Agus Siregar,5,Desa Sukamaju
+P00007,Siti Pratama,8,Desa Bukit Indah
+P00078,Fitri Hidayat,4,Desa Mekarsari
+P00070,Fitri Rahman,8,Desa Karya Baru
+P00003,Nur Hakim,1,Desa Mekarsari
+P00043,Hasan Rahman,2,Desa Sinar Pagi
+P00093,Bayu Siregar,8,Desa Makmur
+P00022,Maya Maulana,8,Desa Harapan
+P00009,Eko Yusuf,8,Desa Tirta Jaya
+P00064,Rina Lubis,7,Desa Makmur
+P00094,Dedi Yusuf,1,Desa Harapan
+P00081,Budi Rahman,2,Desa Teluk Damai
+P00023,Agus Lubis,2,Desa Teluk Damai
+P00021,Siti Kurniawan,5,Desa Tirta Jaya
+P00092,Joko Santoso,6,Desa Teluk Damai
+P00018,Iwan Kurniawan,8,Desa Makmur
+P00048,Nur Lubis,8,Desa Teluk Damai
+P00100,Joko Utami,5,Desa Harapan
+P00095,Maya Hakim,3,Desa Makmur
+P00052,Iwan Siregar,7,Desa Karya Baru
+P00004,Joko Saputra,4,Desa Karya Baru
+P00047,Budi Wijaya,7,Desa Harapan
+P00091,Siti Maulana,6,Desa Tirta Jaya
+P00005,Budi Santoso,8,Desa Tirta Jaya
+P00025,Wati Rahman,6,Desa Harapan
+P00040,Fitri Rahman,3,Desa Makmur
+P00060,Iwan Saputra,4,Desa Karya Baru
+P00096,Putri Hidayat,8,Desa Teluk Damai
+P00056,Sari Hakim,2,Desa Bukit Indah
+P00053,Rudi Santoso,4,Desa Makmur
+P00062,Siti Hakim,1,Desa Sinar Pagi
+P00084,Agus Rahman,1,Desa Makmur
+P00073,Bayu Lubis,3,Desa Makmur
+P00017,Dewi Nasution,5,Desa Karya Baru
+P00034,Nur Nasution,2,Desa Karya Baru
+P00098,Wati Pratama,6,Desa Makmur
+P00089,Eko Rahman,8,Desa Karya Baru
+P00088,Wati Rahman,3,Desa Tirta Jaya
+P00050,Bayu Rahman,8,Desa Harapan
+P00008,Bayu Kurniawan,5,Desa Harapan
+P00032,Agus Lubis,1,Desa Harapan
+P00075,Dedi Hakim,6,Desa Karya Baru
+P00038,Nur Kurniawan,3,Desa Sukamaju
+P00026,Lestari Maulana,3,Desa Tirta Jaya
+P00006,Nur Hakim,4,Desa Harapan
+P00028,Putri Fauzi,5,Desa Bukit Indah
+P00059,Iwan Fauzi,4,Desa Teluk Damai
+P00068,Wati Utami,5,Desa Bukit Indah
+P00024,Joko Wijaya,5,Desa Harapan
+P00090,Maya Pratama,2,Desa Sukamaju
+P00086,Lestari Fauzi,3,Desa Harapan
+P00020,Bayu Hidayat,5,Desa Teluk Damai
+P00082,Andi Siregar,6,Desa Makmur
+P00055,Eko Siregar,2,Desa Sukamaju
+P00069,Maya Maulana,5,Desa Karya Baru
+P00042,Budi Santoso,2,Desa Lestari
+P00085,Budi Siregar,2,Desa Harapan
+P00067,Nur Utami,6,Desa Tirta Jaya
+P00030,Dedi Utami,1,Desa Karya Baru
+P00061,Hasan Utami,4,Desa Teluk Damai
+P00019,Dedi Nasution,2,Desa Tirta Jaya
+P00035,Bayu Hakim,5,Desa Karya Baru
+P00036,Wati Maulana,6,Desa Sukamaju
+P00012,Maya Yusuf,1,Desa Mekarsari
+P00044,Hasan Siregar,2,Desa Mekarsari
+P00010,Maya Hidayat,1,Desa Bukit Indah
+P00097,Hasan Lubis,1,Desa Harapan
+P00049,Dewi Utami,2,Desa Harapan
+P00046,Siti Pratama,6,Desa Teluk Damai
+P00045,Wati Santoso,7,Desa Teluk Damai
+P00033,Joko Hidayat,7,Desa Karya Baru
+P00051,Rudi Lubis,7,Desa Lestari
+P00027,Joko Pratama,1,Desa Bukit Indah
+P00099,Nur Nasution,5,Desa Makmur
+P00087,Sari Santoso,1,Desa Mekarsari
+P00002,Nur Rahman,7,Desa Mekarsari
+P00058,Hasan Pratama,2,Desa Makmur
+P00013,Nur Santoso,5,Desa Tirta Jaya
+P00037,Bayu Kurniawan,6,Desa Sukamaju
+P00015,Budi Hakim,4,Desa Sinar Pagi
+P00011,Siti Lubis,3,Desa Karya Baru
+P00079,Lestari Kurniawan,4,Desa Bukit Indah
+P00001,Eko Hidayat,4,Desa Tirta Jaya
+P00031,Lestari Rahman,8,Desa Bukit Indah
+P00057,Fitri Yusuf,5,Desa Lestari
+P00076,Dewi Hakim,7,Desa Makmur
+P00063,Fitri Yusuf,1,Desa Tirta Jaya
+P00071,Bayu Fauzi,7,Desa Sukamaju
+P00074,Dewi Wijaya,5,Desa Tirta Jaya
+P00054,Nur Fauzi,5,Desa Makmur
+P00072,Rina Yusuf,1,Desa Bukit Indah
+P00080,Agus Maulana,5,Desa Teluk Damai
+P00077,Siti Nasution,7,Desa Bukit Indah
+P00029,Bayu Kurniawan,3,Desa Bukit Indah
+P00014,Rina Wijaya,3,Desa Karya Baru
+P00083,Hasan Saputra,5,Desa Mekarsari
+P00066,Siti Fauzi,4,Desa Makmur
+P00065,Wati Siregar,5,Desa Tirta Jaya
+P00041,Joko Nasution,4,Desa Sukamaju
+P00016,Putri Hakim,8,Desa Karya Baru

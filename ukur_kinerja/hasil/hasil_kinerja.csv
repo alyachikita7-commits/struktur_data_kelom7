@@ -1,0 +1,55 @@
+struktur,operasi,ukuran,mikrodetik
+Array Dinamis,insert,100,0.5670
+Array Dinamis,insert,1000,0.1995
+Array Dinamis,insert,10000,0.3922
+Array Dinamis,search,100,15.5970
+Array Dinamis,search,1000,51.6420
+Array Dinamis,search,10000,763.5250
+Array Dinamis,delete,100,13.9680
+Array Dinamis,delete,1000,124.6230
+Array Dinamis,delete,10000,1420.9010
+Linked List,insert,100,0.3750
+Linked List,insert,1000,0.4970
+Linked List,insert,10000,0.6025
+Linked List,search,100,8.0680
+Linked List,search,1000,55.5740
+Linked List,search,10000,411.1650
+Linked List,delete,100,13.5210
+Linked List,delete,1000,46.5850
+Linked List,delete,10000,440.3170
+BST seimbang,insert,100,1.6410
+BST seimbang,insert,1000,2.7364
+BST seimbang,insert,10000,3.3374
+BST seimbang,search,100,1.5590
+BST seimbang,search,1000,9.0920
+BST seimbang,search,10000,2.8840
+BST seimbang,delete,100,2.2790
+BST seimbang,delete,1000,12.0840
+BST seimbang,delete,10000,4.1900
+BST miring,insert,100,8.1420
+BST miring,insert,1000,65.1273
+BST miring,search,100,8.9600
+BST miring,search,1000,71.6510
+BST miring,delete,100,5.2010
+BST miring,delete,1000,110.5830
+Hash Table,insert,100,3.2290
+Hash Table,insert,1000,4.1013
+Hash Table,insert,10000,4.7416
+Hash Table,search,100,0.7200
+Hash Table,search,1000,1.0160
+Hash Table,search,10000,1.2930
+Hash Table,delete,100,0.9140
+Hash Table,delete,1000,0.9540
+Hash Table,delete,10000,1.2610
+Stack,insert,100,0.2510
+Stack,insert,1000,0.2213
+Stack,insert,10000,0.3780
+Stack,delete,100,0.1960
+Stack,delete,1000,0.1562
+Stack,delete,10000,0.1709
+Antrean,insert,100,0.2430
+Antrean,insert,1000,0.2376
+Antrean,insert,10000,0.2728
+Antrean,delete,100,0.1670
+Antrean,delete,1000,0.1601
+Antrean,delete,10000,0.1934
