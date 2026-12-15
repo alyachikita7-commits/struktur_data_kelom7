@@ -109,3 +109,10 @@ class FiturDistribusi:
 
     def __len__(self):
         return len(self.riwayat)
+
+    def _catat_distribusi(self):
+        id_penerima = baca_id("ID penerima: ")
+        id_bantuan = baca_id("ID bantuan: ")
+        jumlah = baca_angka("Jumlah bantuan (Enter = 1): ", minimum=1, bawaan=1)
+        tanggal = baca_tanggal("Tanggal YYYY-MM-DD (Enter = hari ini): ")
+        lapor(self.sistem.distribusi.catat(id_penerima, id_bantuan, tanggal, jumlah))
