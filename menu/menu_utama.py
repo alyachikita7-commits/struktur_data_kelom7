@@ -289,6 +289,7 @@ class MenuUtama:
     def menu_antrean(self):
         self._jalankan_submenu("ANTREAN PENERIMA", [
             ("Daftarkan penerima ke antrean", self._daftar_antrean),
+            ("Layani antrean & salurkan bantuan", self._layani_dan_salurkan),
             ("Layani penerima terdepan", self._layani_antrean),
             ("Lihat penerima terdepan", self._lihat_depan_antrean),
             ("Tampilkan antrean", self._tampilkan_antrean),
@@ -296,6 +297,31 @@ class MenuUtama:
 
     def _daftar_antrean(self):
         lapor(self.sistem.antrean.daftar(baca_id("ID penerima: ")))
+
+    def _layani_dan_salurkan(self):
+        while not self.sistem.antrean.antrean.kosong():
+            calon = self.sistem.antrean.lihat_depan()
+            if self.sistem.penerima.cari(calon.id_penerima) is calon:
+                break
+            self.sistem.antrean.layani()
+
+        penerima = self.sistem.antrean.lihat_depan()
+        if penerima is None:
+            print("Antrean kosong")
+            return
+
+        print(f"Penerima terdepan: {penerima}")
+        id_bantuan = baca_id("ID bantuan yang disalurkan: ")
+        tanggal = baca_tanggal("Tanggal YYYY-MM-DD (Enter = hari ini): ")
+        berhasil, pesan = self.sistem.distribusi.catat(
+            penerima.id_penerima, id_bantuan, tanggal
+        )
+        if not berhasil:
+            lapor((False, pesan))
+            return
+
+        self.sistem.antrean.layani()
+        lapor((True, f"{penerima.id_penerima} dilayani. {pesan}"))
 
     def _layani_antrean(self):
         penerima = self.sistem.antrean.layani()
