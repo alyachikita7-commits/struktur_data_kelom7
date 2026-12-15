@@ -21,24 +21,15 @@ class MenuUtama:
 
     def jalankan(self):
         pilihan = [
-            ("Data Penerima        (Array Dinamis + BST)", self.menu_penerima),
-            ("Data Bantuan         (Array Dinamis + Hash Table)", self.menu_bantuan),
-            ("Antrean Penerima     (Queue)", self.menu_antrean),
-            ("Distribusi Bantuan   (Linked List + Stack)", self.menu_distribusi),
-            ("Posko & Relawan      (Graph, BFS, DFS)", self.menu_posko),
-            ("Peragaan Struktur Data (traversal, pohon, hash, variasi graph)", self.menu_peragaan),
-            ("Analisis & Pengujian (kinerja, uji otomatis, data uji)", self.menu_analisis),
+            ("Layanan Petugas", self.menu_petugas),
+            ("Admin", self.menu_admin),
         ]
         while True:
             garis("SISTEM MANAJEMEN PENANGGULANGAN BENCANA")
             self._tampilkan_ringkasan()
-            print("LAYANAN PETUGAS")
-            for nomor, (nama, _) in enumerate(pilihan[:5], start=1):
+            for nomor, (nama, _) in enumerate(pilihan, start=1):
                 print(f"{nomor}. {nama}")
-            print("\nUNTUK DEMO & EVALUASI")
-            for nomor, (nama, _) in enumerate(pilihan[5:], start=6):
-                print(f"{nomor}. {nama}")
-            print("\n0. Keluar")
+            print("0. Keluar")
             nomor = baca_pilihan("Pilih menu: ", len(pilihan))
             if nomor == 0:
                 print("Terima kasih, program selesai.")
@@ -52,7 +43,7 @@ class MenuUtama:
               f"{len(sistem.posko.daftar_relawan)} relawan")
         print(f"Antrean: {len(sistem.antrean)} orang\n")
 
-    def _jalankan_submenu(self, judul, pilihan):
+    def _jalankan_submenu(self, judul, pilihan, pakai_jeda=True):
         while True:
             garis(judul)
             for nomor, (nama, _) in enumerate(pilihan, start=1):
@@ -63,7 +54,8 @@ class MenuUtama:
                 return
             print()
             pilihan[nomor - 1][1]()
-            jeda()
+            if pakai_jeda:
+                jeda()
 
     def _tanya_batas(self):
         return baca_angka("Tampilkan berapa data? (Enter = 20): ", minimum=1, bawaan=20)
@@ -104,14 +96,37 @@ class MenuUtama:
             ("Ilustrasi variasi graph (berarah / berbobot)", demo_variasi_graph),
         ])
 
-    # ---------- Analisis & Pengujian ----------
+    # ---------- Menu Petugas & Admin ----------
 
-    def menu_analisis(self):
-        self._jalankan_submenu("ANALISIS & PENGUJIAN", [
-            ("Pengukuran kinerja & analisis kompleksitas", self._ukur_kinerja),
-            ("Pengujian otomatis (struktur data & fitur)", self._jalankan_pengujian),
-            ("Muat ulang data uji (100 / 1.000 / 10.000)", self._muat_ulang),
-        ])
+    def menu_petugas(self):
+        self._jalankan_submenu("LAYANAN PETUGAS", [
+            ("Data Penerima", self.menu_penerima),
+            ("Data Bantuan", self.menu_bantuan),
+            ("Antrean Penerima", self.menu_antrean),
+            ("Distribusi Bantuan", self.menu_distribusi),
+            ("Posko & Relawan", self.menu_posko),
+        ], pakai_jeda=False)
+
+    def menu_admin(self):
+        pilihan = [
+            ("Peragaan Struktur Data", self.menu_peragaan, False),
+            ("Pengukuran kinerja & analisis kompleksitas", self._ukur_kinerja, True),
+            ("Pengujian otomatis (struktur data & fitur)", self._jalankan_pengujian, True),
+            ("Muat ulang data uji (100 / 1.000 / 10.000)", self._muat_ulang, True),
+        ]
+        while True:
+            garis("MENU ADMIN")
+            for nomor, (nama, _, _) in enumerate(pilihan, start=1):
+                print(f"{nomor}. {nama}")
+            print("0. Kembali")
+            nomor = baca_pilihan("Pilih menu: ", len(pilihan))
+            if nomor == 0:
+                return
+            print()
+            _, aksi, perlu_jeda = pilihan[nomor - 1]
+            aksi()
+            if perlu_jeda:
+                jeda()
 
     @staticmethod
     def _rangkai_id(daftar, nama_atribut, batas):
@@ -125,11 +140,11 @@ class MenuUtama:
     # ---------- Penerima ----------
 
     def menu_penerima(self):
-        self._jalankan_submenu("DATA PENERIMA (Array Dinamis + BST)", [
-            ("Tampilkan semua (urutan masuk, Array)", self._tampilkan_penerima),
-            ("Tampilkan urut ID (inorder BST)", self._tampilkan_penerima_urut),
+        self._jalankan_submenu("DATA PENERIMA", [
+            ("Tampilkan semua (urutan masuk)", self._tampilkan_penerima),
+            ("Tampilkan urut ID", self._tampilkan_penerima_urut),
             ("Tambah penerima", self._tambah_penerima),
-            ("Cari penerima berdasarkan ID (BST)", self._cari_penerima),
+            ("Cari penerima berdasarkan ID", self._cari_penerima),
             ("Ubah penerima", self._ubah_penerima),
             ("Hapus penerima", self._hapus_penerima),
         ])
@@ -197,10 +212,10 @@ class MenuUtama:
     # ---------- Bantuan ----------
 
     def menu_bantuan(self):
-        self._jalankan_submenu("DATA BANTUAN (Array Dinamis + Hash Table)", [
-            ("Tampilkan semua bantuan (Array)", self._tampilkan_bantuan),
+        self._jalankan_submenu("DATA BANTUAN", [
+            ("Tampilkan semua bantuan", self._tampilkan_bantuan),
             ("Tambah bantuan", self._tambah_bantuan),
-            ("Cari bantuan berdasarkan ID (Hash Table)", self._cari_bantuan),
+            ("Cari bantuan berdasarkan ID", self._cari_bantuan),
             ("Ubah jumlah bantuan", self._ubah_bantuan),
             ("Hapus bantuan", self._hapus_bantuan),
         ])
@@ -272,10 +287,10 @@ class MenuUtama:
     # ---------- Antrean ----------
 
     def menu_antrean(self):
-        self._jalankan_submenu("ANTREAN PENERIMA (Queue / FIFO)", [
-            ("Daftarkan penerima ke antrean (enqueue)", self._daftar_antrean),
-            ("Layani penerima terdepan (dequeue)", self._layani_antrean),
-            ("Lihat penerima terdepan (peek)", self._lihat_depan_antrean),
+        self._jalankan_submenu("ANTREAN PENERIMA", [
+            ("Daftarkan penerima ke antrean", self._daftar_antrean),
+            ("Layani penerima terdepan", self._layani_antrean),
+            ("Lihat penerima terdepan", self._lihat_depan_antrean),
             ("Tampilkan antrean", self._tampilkan_antrean),
         ])
 
@@ -296,15 +311,15 @@ class MenuUtama:
     # ---------- Distribusi ----------
 
     def menu_distribusi(self):
-        self._jalankan_submenu("DISTRIBUSI BANTUAN (Linked List + Stack)", [
+        self._jalankan_submenu("DISTRIBUSI BANTUAN", [
             ("Catat distribusi baru", self._catat_distribusi),
             ("Tandai distribusi selesai", self._selesaikan_distribusi),
             ("Batalkan distribusi", self._batalkan_distribusi),
-            ("Koreksi aksi terakhir (undo, Stack)", self._koreksi_distribusi),
+            ("Koreksi aksi terakhir (undo)", self._koreksi_distribusi),
             ("Cari distribusi berdasarkan ID", self._cari_distribusi),
             ("Riwayat distribusi per penerima", self._riwayat_penerima),
-            ("Tampilkan riwayat distribusi (Linked List)", self._tampilkan_riwayat),
-            ("Tampilkan tumpukan aksi (Stack)", self._tampilkan_aksi),
+            ("Tampilkan riwayat distribusi", self._tampilkan_riwayat),
+            ("Tampilkan tumpukan aksi", self._tampilkan_aksi),
         ])
 
     def _catat_distribusi(self):
@@ -344,8 +359,8 @@ class MenuUtama:
     # ---------- Posko & Relawan ----------
 
     def menu_posko(self):
-        self._jalankan_submenu("POSKO & RELAWAN (Graph)", [
-            ("Tampilkan jaringan posko (adjacency list)", self._tampilkan_jaringan),
+        self._jalankan_submenu("POSKO & RELAWAN", [
+            ("Tampilkan jaringan posko", self._tampilkan_jaringan),
             ("Telusuri BFS dari posko", self._telusuri_bfs),
             ("Telusuri DFS dari posko", self._telusuri_dfs),
             ("Cek keterhubungan dua posko", self._cek_terhubung),
