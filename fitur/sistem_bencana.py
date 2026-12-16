@@ -1,4 +1,3 @@
-
 from alat.muat_data import (muat_penerima, muat_bantuan, muat_distribusi,
                             muat_posko, muat_jalur_posko, muat_relawan)
 from fitur.fitur_penerima import FiturPenerima
@@ -22,7 +21,7 @@ class SistemBencana:
         self.distribusi.muat(muat_distribusi())
         self.posko.muat(muat_posko(), muat_jalur_posko(), muat_relawan())
 
-    def layani_dan_salurkan(self, id_bantuan, jumlah=1, tanggal=None):
+    def layani_dan_salurkan(self, id_bantuan, tanggal=None):
         # Bersihkan jika di depan ada penerima yang datanya sudah terhapus
         while not self.antrean.antrean.kosong():
             calon = self.antrean.lihat_depan()
@@ -35,7 +34,7 @@ class SistemBencana:
             return False, "Antrean kosong"
 
         berhasil, pesan = self.distribusi.catat(
-            penerima.id_penerima, id_bantuan, tanggal, jumlah
+            penerima.id_penerima, id_bantuan, tanggal
         )
         if not berhasil:
             return False, pesan
