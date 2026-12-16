@@ -94,6 +94,12 @@ class FiturDistribusi:
                 hasil.tambah(distribusi)
         return hasil
 
+    def punya_riwayat_penerima(self, id_penerima):
+        return self.riwayat.cari("id_penerima", id_penerima) is not None
+
+    def punya_riwayat_bantuan(self, id_bantuan):
+        return self.riwayat.cari("id_bantuan", id_bantuan) is not None
+
     def tampilkan_riwayat(self, batas=20):
         for nomor, distribusi in enumerate(self.riwayat, start=1):
             if nomor > batas:
@@ -109,10 +115,3 @@ class FiturDistribusi:
 
     def __len__(self):
         return len(self.riwayat)
-
-    def _catat_distribusi(self):
-        id_penerima = baca_id("ID penerima: ")
-        id_bantuan = baca_id("ID bantuan: ")
-        jumlah = baca_angka("Jumlah bantuan (Enter = 1): ", minimum=1, bawaan=1)
-        tanggal = baca_tanggal("Tanggal YYYY-MM-DD (Enter = hari ini): ")
-        lapor(self.sistem.distribusi.catat(id_penerima, id_bantuan, tanggal, jumlah))
