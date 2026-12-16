@@ -181,7 +181,7 @@ class MenuUtama:
     def _hapus_penerima(self):
         id_penerima = baca_id("ID penerima yang dihapus: ")
         if baca_ya_tidak(f"Yakin hapus {id_penerima}?"):
-            lapor(self.sistem.penerima.hapus(id_penerima))
+            lapor(self.sistem.hapus_penerima_aman(id_penerima))
 
     def _traversal_bst(self):
         pohon = self.sistem.penerima.pohon
@@ -249,7 +249,7 @@ class MenuUtama:
     def _hapus_bantuan(self):
         id_bantuan = baca_id("ID bantuan yang dihapus: ")
         if baca_ya_tidak(f"Yakin hapus {id_bantuan}?"):
-            lapor(self.sistem.bantuan.hapus(id_bantuan))
+            lapor(self.sistem.hapus_bantuan_aman(id_bantuan))
 
     def _info_tabel(self):
         self.sistem.bantuan.info_tabel()
@@ -313,15 +313,7 @@ class MenuUtama:
         print(f"Penerima terdepan: {penerima}")
         id_bantuan = baca_id("ID bantuan yang disalurkan: ")
         tanggal = baca_tanggal("Tanggal YYYY-MM-DD (Enter = hari ini): ")
-        berhasil, pesan = self.sistem.distribusi.catat(
-            penerima.id_penerima, id_bantuan, tanggal
-        )
-        if not berhasil:
-            lapor((False, pesan))
-            return
-
-        self.sistem.antrean.layani()
-        lapor((True, f"{penerima.id_penerima} dilayani. {pesan}"))
+        lapor(self.sistem.layani_dan_salurkan(id_bantuan, tanggal))
 
     def _layani_antrean(self):
         penerima = self.sistem.antrean.layani()
